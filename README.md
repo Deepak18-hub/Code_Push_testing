@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Resume Parser Web App
 
 This is a simple web application built with Python and Flask that allows users to upload their resumes in PDF format. The app extracts and displays key information such as **Name**, **Contact**, **Location**, and **Skills** using natural language processing and regular expressions.
@@ -36,3 +37,6 @@ Make sure you have Python installed. Then install dependencies:
 
 ```bash
 pip install -r requirements.txt
+=======
+# Code_Push_testing
+>>>>>>> e3b4b8089498ce00c8a8a70fd629432ebaf12b0b
